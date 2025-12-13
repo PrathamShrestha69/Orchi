@@ -2,7 +2,12 @@ import React from "react";
 
 const Cards = () => {
   return (
-    <div className="mt-15 lg:mt-0 items-center flex flex-col lg:flex-row gap-5 w-full h-screen bg-zinc-900 px-5 lg:px-32">
+    <div
+    id="card"
+      data-scroll
+      data-scroll-speed="1.6"
+      className="mt-15 lg:mt-0 items-center flex flex-col lg:flex-row gap-5 w-full h-screen bg-zinc-900 px-5 lg:px-32"
+    >
       <div className="cardcontainer w-70 lg:w-1/2 h-[50vh] ">
         <div className="card relative rounded-2xl card w-full h-full bg-[#004D43] flex items-center justify-center">
           <img

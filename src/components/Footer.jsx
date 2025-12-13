@@ -2,7 +2,13 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <div className=" flex gap-5 w-full h-screen bg-zinc-900 py-32 px-8 lg:p-20">
+    <div
+    id="contact"
+      data-scroll
+      data-scroll-section
+      data-scroll-speed="-0.2"
+      className=" flex gap-5 w-full h-screen bg-zinc-900 py-32 px-8 lg:p-20"
+    >
       <div className='w-1/2 flex flex-col h-full justify-between font-["Founders_Grotesk_X-Condense"]'>
         <div className="heading">
           <h1 className="text-[5vw] font-semibold uppercase leading-none lg:-mb-3">
@@ -44,14 +50,19 @@ const Footer = () => {
       </div>
       <div className="w-1/2 font-['Founders_Grotesk_X-Condense']">
         <h1 className="text-[5vw] font-semibold uppercase leading-none lg:-mb-6">
-            Presentations
-            
-          </h1>
-          <div className="details mt-10 font-['Neue_Montreal']">
-            <a className="block tet-2xl font-light" href="#">Facebook</a>
-            <a className="block tet-2xl font-light" href="#">Instagram</a>
-            <a className="block tet-2xl font-light" href="#">Twitter</a>
-          </div>
+          Presentations
+        </h1>
+        <div className="details mt-10 font-['Neue_Montreal']">
+          <a className="block tet-2xl font-light" href="#">
+            Facebook
+          </a>
+          <a className="block tet-2xl font-light" href="#">
+            Instagram
+          </a>
+          <a className="block tet-2xl font-light" href="#">
+            Twitter
+          </a>
+        </div>
       </div>
     </div>
   );

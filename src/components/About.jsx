@@ -1,8 +1,16 @@
-import React from "react";
+import React, { useState } from "react";
+import { FaArrowUpLong } from "react-icons/fa6";
 
 const About = () => {
+  const [isActive, setIsActive] = useState(false);
+  const hover = () => {
+    setIsActive(true);
+  };
+  const hoverOut = () => {
+    setIsActive(false);
+  };
   return (
-    <div className="w-full  py-15 bg-[#CDEA68] rounded-t-2xl text-black">
+    <div id="about" className="w-full  py-15 bg-[#CDEA68] rounded-t-2xl text-black">
       <h1 className='font-["Neue_Montreal"]  text-2xl lg:text-6xl px-3 lg:px-15 lg:py-10'>
         We craft category-defining presentations, brand identities, and digital
         experiences that{" "}
@@ -29,13 +37,35 @@ const About = () => {
       </div>
       <div className="border-t-[1px] w-full border-[#a5bb55] lg:flex gap-5 lg:gap-5 pt-10 lg:mt-20 px-10">
         <div className="lg:w-1/2">
-          <h1 className="lg:text-7xl text-5xl ">Our Approach</h1>
-          <button className="py-5 px-10 lg:px-6 lg:py-4 bg-zinc-900 rounded-full text-white mt-10 flex gap-6 items-center uppercase">
+          <h1 className="lg:text-7xl text-5xl">Our Approach</h1>
+          <button
+            onMouseEnter={hover}
+            onMouseLeave={hoverOut}
+            className="py-5 px-10 lg:px-6 lg:py-4 bg-zinc-700 rounded-full text-white mt-10 flex gap-6 items-center uppercase hover:bg-black transition-colors translate-y-10 "
+          >
             Read More
-            <div className="w-2 h-2 bg-zinc-100 rounded-full"></div>
+            <div
+              className={`${
+                isActive
+                  ? "scale-200 transition-transform transform-stroke "
+                  : "w-2 h-2"
+              }  bg-zinc-100 rounded-full items-center justify-center transition-transform transform-flat`}
+            >
+              {isActive ? (
+                <FaArrowUpLong className="rotate-45 text-black p-1" />
+              ) : (
+                <span></span>
+              )}
+            </div>
           </button>
         </div>
-        <div className="lg:w-1/2 h-[60vh] bg-green-600 rounded-2xl mt-10 lg:mt-0"></div>
+        <div
+          className={`${
+            isActive
+              ? "scale-105 transition-transform transform-flat"
+              : "sclae-none transition-transform transform-flat"
+          } lg:w-1/2 h-[60vh] bg-green-600 rounded-2xl mt-10 lg:mt-0`}
+        ></div>
       </div>
     </div>
   );

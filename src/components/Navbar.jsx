@@ -1,7 +1,21 @@
 import React, { useState } from "react";
 import { Cross as Hamburger } from "hamburger-react";
 
-const navLinks = ["Services", "Our Work", "About Us", "Insights", "Contact Us"];
+const navLinks = [
+  {"name":"Marquee",
+    "link":"#marquee"
+  },
+  {"name":"Cards",
+    "link":"#card"
+  }, 
+  {"name":"About Us",
+    "link":"#about"
+  }, 
+  {"name":"Featured",
+    "link":"#featured"
+  }, {"name":"Contact Us",
+    "link":"#contact"
+  }];
 
 const Logo = () => (
   <div className="text-white">
@@ -43,19 +57,20 @@ const Navbar = () => {
   const closeMenu = () => setIsOpen(false);
 
   return (
-    <header className="fixed w-full px-6 md:px-16 py-6 flex font-['NeueMontreal']  items-center justify-between">
+    <header className=" text-white fixed w-full px-6 md:px-16 py-6 flex font-['NeueMontreal']  items-center justify-between">
       <Logo />
 
       {/* Desktop links */}
       <nav className="hidden lg:flex gap-8 items-center">
         {navLinks.map((link, index) => (
           <a
-            key={link}
+            key={link.name}
+            href={link.link}
             className={`text-sm capitalize font-extralight transition hover:text-white/80 ${
               index === navLinks.length - 1 ? "ml-40" : ""
             }`}
           >
-            {link}
+            {link.name}
           </a>
         ))}
       </nav>
@@ -125,10 +140,10 @@ const Navbar = () => {
             <a
               key={link}
               className="font-extrabold text-6xl gap-5 text-balance font-stretch-50% tracking-tight"
-              href="#"
+              href={link.link}
               onClick={closeMenu}
             >
-              {link}
+              {link.name}
             </a>
           ))}
         </div>

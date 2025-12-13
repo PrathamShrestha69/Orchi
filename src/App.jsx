@@ -1,25 +1,30 @@
-import Navbar from './components/Navbar'
-import LandingPage from './components/LandingPage'
-import Marquee from './components/Marquee'
-import About from './components/About'
-import Eyes from './components/Eyes'
-import Featured from './components/Featured'
-import Cards from './components/Cards'
-import Footer from './components/Footer'
+import Navbar from "./components/Navbar";
+import LandingPage from "./components/LandingPage";
+import Marquee from "./components/Marquee";
+import About from "./components/About";
+import Eyes from "./components/Eyes";
+import Featured from "./components/Featured";
+import Cards from "./components/Cards";
+import Footer from "./components/Footer";
+import LocomotiveScroll from "locomotive-scroll";
 
 const App = () => {
-  return (
-    <div className='w-full min-h-screen bg-zinc-900 text-white'>
-      <Navbar/>
-      <LandingPage/>
-      <Marquee/>
-      <About/>
-      <Eyes/>
-      <Featured/>
-      <Cards/>
-      <Footer/>
-    </div>
-  )
-}
+  const locomotiveScroll = new LocomotiveScroll();
 
-export default App
+  return (
+    <div className="w-full min-h-screen bg-zinc-900 text-white">
+      <div className="fixed top-0 left-0 w-full z-50">
+        <Navbar />
+      </div>
+      <LandingPage />
+      <Marquee />
+      <About />
+      <Eyes />
+      <Featured />
+      <Cards />
+      <Footer />
+    </div>
+  );
+};
+
+export default App;
