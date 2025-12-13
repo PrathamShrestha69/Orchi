@@ -36,7 +36,7 @@ const About = () => {
         </div>
       </div>
       <div className="border-t-[1px] w-full border-[#a5bb55] lg:flex gap-5 lg:gap-5 pt-10 lg:mt-20 px-10">
-        <div className="lg:w-1/2">
+        <div className="lg:w-1/2 ">
           <h1 className="lg:text-7xl text-5xl">Our Approach</h1>
           <button
             onMouseEnter={hover}
@@ -64,7 +64,7 @@ const About = () => {
             isActive
               ? "scale-105 transition-transform transform-flat"
               : "sclae-none transition-transform transform-flat"
-          } lg:w-1/2 h-[60vh] bg-green-600 rounded-2xl mt-10 lg:mt-0`}
+          } lg:w-1/2 h-[60vh] bg-green-600 rounded-2xl mt-20 lg:mt-0`}
         ></div>
       </div>
     </div>
