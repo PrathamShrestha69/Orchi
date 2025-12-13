@@ -17,9 +17,9 @@ const LandingPage = () => {
                 {index === 1 && (
                   <motion.div
                     initial={{ width: 0 }}
-                    animate={{ width: "8vw" }}
+                    animate={{ width: 'var(--target-width)' }}
                     transition={{ ease: [0.76, 0, 0.24, 1], duration: 1 }}
-                    className="mr-2 lg:mr-5 w-[15vw] h-[10vw] lg:w-[8vw] rounded-md lg:h-[5.3vw] lg:-top-[2vw] bg-green-700 leading-[6vw]"
+                    className="mr-2 lg:mr-5 h-[10vw] [--target-width:15vw] lg:[--target-width:8vw] rounded-md lg:h-[5.3vw] lg:-top-[2vw] bg-green-700 leading-[6vw]"
                   ></motion.div>
                 )}
                 <h1 className="uppercase leading-[11vw] md:leading-[7vw] lg:leading-[5.8vw] text-5xl font-stretch-50% tracking-tight text-left md:text-6xl font-['Founders_Grotesk_X-Condensed'] lg:text-8xl font-bold">
@@ -30,7 +30,7 @@ const LandingPage = () => {
           );
         })}
       </div>
-      <div className="border-t-[1px] border-zinc-800 mt-62 lg:mt-20 flex flex-col lg:flex-row gap-15 lg:gap-0 items-left lg:justify-between lg:items-center py-15 lg:py-5 px-5 lg:px-20">
+      <div className="border-t-[1px] border-zinc-800 mt-62 lg:mt-20 flex flex-col lg:flex-row gap-10 lg:gap-0 items-left lg:justify-between lg:items-center py-15 lg:py-5 px-5 lg:px-20">
         {["For Public and private companies", "From the first page to IPO"].map(
           (item, index) => {
             return (
